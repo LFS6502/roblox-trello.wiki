@@ -6,8 +6,10 @@ Returns the id of the board.
 
 ***
 
-## _table_ **GetData()**
-Returns a table containing all data about the board. 
+## _table_ **GetData( _string_ suffix)**
+Returns data about the list.  
+This function is used by other functions.  
+The usage of this function is discouraged.
 
 ***
 
