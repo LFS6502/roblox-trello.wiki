@@ -45,8 +45,8 @@ Returns a table of List objects, with numerical indexes.
 ***
 
 ## _void_ **SetProperty( _string_ property, _Variant_ value)**
-Sets the Board's properties.
-This function is used by other functions.
+Sets the Board's properties.  
+This function is used by other functions.  
 The usage of this function is discouraged.
 
 ***
