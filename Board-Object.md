@@ -1,1 +1,56 @@
-# Methods
+
+
+## _string_ **GetId()**
+Returns the id of the board.
+
+
+***
+
+## _table_ **GetData()**
+Returns a table containing all data about the board. 
+
+***
+
+## _string_ **GetUrl()**
+Returns the full URL of the board.
+
+***
+
+## _string_ **GetShortUrl()**
+Returns the short URL of the board.
+
+
+***
+
+## _string_ **GetName()**
+Returns the name of the board.
+
+***
+
+## _string_ **GetDesc()**
+Returns the description of the board.
+
+
+***
+
+## _bool_ **isClosed()**
+Returns whether the board is closed (archived).
+
+***
+
+## _void_ **SetProperty( _string_ property, _Variant_ value)**
+Sets the given property of the Board to the given value.
+
+***
+
+## _void_ **SetName( _string_ name)**
+Renames the board.
+
+***
+
+## _void_ **SetDesc( _string_ desc)**
+Sets the description of the board.
+
+
+
+
