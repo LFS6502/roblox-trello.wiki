@@ -38,6 +38,10 @@ Returns whether the board is closed (archived).
 
 ***
 
+## _table_ **GetLists()**
+Returns a table of List objects, with numerical indexes.
+***
+
 ## _void_ **SetProperty( _string_ property, _Variant_ value)**
 Sets the given property of the Board to the given value.
 
