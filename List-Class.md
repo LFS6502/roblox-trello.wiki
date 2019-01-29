@@ -46,6 +46,8 @@ The usage of this function is discouraged.
 ## _void_ **SetName( _string_ name)**
 Sets the name of the list.
 
+***
+
 ## _void_ **SetBoard( _[Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)_  board)
 Moves the list to the specified board.
 
