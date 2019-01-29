@@ -7,7 +7,7 @@ Returns the id of the board.
 ***
 
 ## _table_ **GetData( _string_ suffix)**
-Returns data about the list.  
+Returns data about the board.  
 This function is used by other functions.  
 The usage of this function is discouraged.
 
