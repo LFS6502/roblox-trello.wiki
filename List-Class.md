@@ -37,6 +37,9 @@ Returns whether the list is closed (archived).
 Returns the position of the list in the board.
 
 ***
+### _string_ **ClassName()**
+Returns "List"
+***
 
 ### _void_ **SetProperty( _string_ property, _Variant_ value)**
 Sets properties on the list.  
