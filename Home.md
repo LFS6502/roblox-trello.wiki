@@ -6,4 +6,6 @@ Discord: https://discord.gg/RBhP6Ad
 
 Classes:  
 [Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)  
-[List](https://github.com/HypheX/trello-v1/wiki/List-Class)
+[List](https://github.com/HypheX/trello-v1/wiki/List-Class)  
+[Card](https://github.com/HypheX/trello-v1/wiki/Card-Class)
+
