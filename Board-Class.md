@@ -48,6 +48,14 @@ Returns a table of List objects, with numerical indexes.
 Returns a table of Card objects, with numerical indexes.
 
 ***
+### _[List](https://github.com/HypheX/trello-v1/wiki/List-Class)_ **GetListByName( _string_ name)**
+Returns the first list which name matches the argument.
+
+***
+### _[Card](https://github.com/HypheX/trello-v1/wiki/Card-Class)_ **GetCardByName( _string_ name)**
+Returns the first card which name matches the argument.
+
+***
 ### _string_ **ClassName()**
 Returns "Board"
 ***
