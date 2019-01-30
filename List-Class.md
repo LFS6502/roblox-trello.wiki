@@ -38,7 +38,7 @@ Returns the position of the list in the board.
 ***
 
 ## _void_ **SetProperty( _string_ property, _Variant_ value)**
-Returns data about the list.  
+Sets properties on the list.  
 This function is used by other functions.  
 The usage of this function is discouraged.
 
