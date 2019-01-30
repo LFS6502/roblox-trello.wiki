@@ -35,7 +35,9 @@ Returns whether the list is closed (archived).
 
 ### _int_ **GetPosition()**
 Returns the position of the list in the board.
-
+***
+### _[Card](https://github.com/HypheX/trello-v1/wiki/Card-Class)_ **GetCardByName( _string_ name)**
+Returns the first card which name matches the argument.
 ***
 ### _string_ **ClassName()**
 Returns "List"
