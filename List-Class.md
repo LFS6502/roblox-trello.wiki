@@ -18,7 +18,7 @@ Returns the name of the list.
 ***
 
 ## _[Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)_ **GetBoard()**
-Returns the name of the list.
+Returns the list's board as a Board object.
 
 ***
 
