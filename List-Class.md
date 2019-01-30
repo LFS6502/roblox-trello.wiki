@@ -48,7 +48,7 @@ Sets the name of the list.
 
 ***
 
-## _void_ **SetBoard( _[Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)_  board)
+## _void_ **Move( _[Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)_  board)
 Moves the list to the specified board.
 
 
