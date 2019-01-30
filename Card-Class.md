@@ -39,6 +39,9 @@ Returns whether the card is closed (archived).
 
 ### _int_ **GetPosition()**
 Returns the position of the card in the list.
+***
+### _string_ **ClassName()**
+Returns "Card"
 
 ***
 
