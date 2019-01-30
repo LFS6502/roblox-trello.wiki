@@ -48,6 +48,9 @@ Returns a table of List objects, with numerical indexes.
 Returns a table of Card objects, with numerical indexes.
 
 ***
+### _string_ **ClassName()**
+Returns "Board"
+***
 
 ### _void_ **SetProperty( _string_ property, _Variant_ value)**
 Sets the Board's properties.  
