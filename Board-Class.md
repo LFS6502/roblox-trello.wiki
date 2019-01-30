@@ -59,6 +59,19 @@ Renames the board.
 ## _void_ **SetDesc( _string_ desc)**
 Sets the description of the board.
 
+***
+
+## _void_ **SetClosed( _bool_ closed)**
+Opens or closes (archiving) the board.
+
+***
+
+## _void_ **Delete()**
+Deletes the board.  
+**NOT REVERSIBLE!**
+
+
+
 
 
 
