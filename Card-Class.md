@@ -57,6 +57,10 @@ Sets the name of the card.
 Moves the card to the specified list.
 
 ***
+### _void_ **Comment( _string_ text)**
+Posts a comment to the card.
+
+***
 ### _void_ **Delete()**
 Deletes the card.  
 **NOT REVERSIBLE!**
