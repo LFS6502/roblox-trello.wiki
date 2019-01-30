@@ -42,6 +42,11 @@ Returns whether the board is closed (archived).
 
 ## _table_ **GetLists()**
 Returns a table of List objects, with numerical indexes.
+
+***
+## _table_ **GetCards()**
+Returns a table of Card objects, with numerical indexes.
+
 ***
 
 ## _void_ **SetProperty( _string_ property, _Variant_ value)**
