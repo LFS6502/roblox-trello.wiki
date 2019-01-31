@@ -10,7 +10,7 @@ So here's a few important points that you MUST be aware of before upgrading/down
 * If within the same X version, upgrading  to another Y is guaranteed to work, however, downgrading is not.
 * If upgrading/downgrading to another X version, there is no guarantee that your current code will work.
   
-It is strong recommended that you always update to the latest Y version within the same X, as it may include new features, or bug fixes. If possible, you should also update to the latest X.
+It is strongly recommended that you always update to the latest Y version within the same X, as it may include new features, or bug fixes. If possible, you should also update to the latest X.
 The wiki always shows the API's latest version. For new work, you should always use the latest version available.  
 It is also recommended that you save a copy of the current documentation in case future reference is needed on the now old version.
 
