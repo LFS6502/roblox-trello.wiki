@@ -2,7 +2,7 @@ Welcome to the Wiki! Here, you will find all the documentation for the API!
 This is a project that I started a while ago, and I am very happy to release it!  
 Discord: https://discord.gg/RBhP6Ad
 ***
-### IMPORTANT INFORMATION
+# IMPORTANT INFORMATION
 Versioning follows the [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) format.  
 So here's a few important points that you MUST be aware of before upgrading/downgrading.  
 * Versions are formatted as X.Y.Z, following the semantic versioning specifications.  
