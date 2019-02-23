@@ -33,6 +33,9 @@ Returns whether the list is closed (archived).
 
 ***
 
+### _table_ **GetCards()**
+Returns a table of Card objects, with numerical indexes.
+***
 ### _int_ **GetPosition()**
 Returns the position of the list in the board.
 ***
