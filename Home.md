@@ -35,6 +35,9 @@ The function creates a new element in Trello, and returns the corresponding obje
 If a board is found with the specified name, returns the board object, else, returns nil.
 ***
 
+# Docs Format
+{returns} function ({arg type} {arg})
+
 # Classes
 * [Board](https://github.com/HypheX/trello-v1/wiki/Board-Class)  
 * [List](https://github.com/HypheX/trello-v1/wiki/List-Class)  
