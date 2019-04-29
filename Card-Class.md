@@ -55,6 +55,10 @@ The usage of this function is discouraged.
 Sets the name of the card.
 
 ***
+### _void_ **SetDesc( _string_ desc)**
+Sets the description of the card.
+
+***
 
 ### _void_ **Move( _[List](https://github.com/HypheX/trello-v1/wiki/List-Class)_  list)**
 Moves the card to the specified list.
